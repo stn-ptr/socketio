@@ -6,8 +6,8 @@ import (
 	"io"
 	"reflect"
 
-	"github.com/googollee/go-socket.io/engineio/session"
-	"github.com/googollee/go-socket.io/logger"
+	"github.com/stn-ptr/socketio/engineio/session"
+	"github.com/stn-ptr/socketio/logger"
 )
 
 type FrameWriter interface {

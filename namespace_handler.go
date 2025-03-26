@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/googollee/go-socket.io/parser"
+	"github.com/stn-ptr/socketio/parser"
 )
 
 type namespaceHandler struct {

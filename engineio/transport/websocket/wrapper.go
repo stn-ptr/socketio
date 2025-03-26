@@ -7,11 +7,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/googollee/go-socket.io/logger"
 	"github.com/gorilla/websocket"
+	"github.com/stn-ptr/socketio/logger"
 
-	"github.com/googollee/go-socket.io/engineio/frame"
-	"github.com/googollee/go-socket.io/engineio/transport"
+	"github.com/stn-ptr/socketio/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/transport"
 )
 
 type wrapper struct {

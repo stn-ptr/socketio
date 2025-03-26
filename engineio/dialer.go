@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/googollee/go-socket.io/engineio/packet"
-	"github.com/googollee/go-socket.io/engineio/transport"
-	"github.com/googollee/go-socket.io/logger"
+	"github.com/stn-ptr/socketio/engineio/packet"
+	"github.com/stn-ptr/socketio/engineio/transport"
+	"github.com/stn-ptr/socketio/logger"
 )
 
 // Dialer is dialer configure.

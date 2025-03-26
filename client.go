@@ -6,11 +6,11 @@ import (
 	"path"
 	"strings"
 
-	"github.com/googollee/go-socket.io/engineio"
-	"github.com/googollee/go-socket.io/engineio/transport"
-	"github.com/googollee/go-socket.io/engineio/transport/polling"
-	"github.com/googollee/go-socket.io/logger"
-	"github.com/googollee/go-socket.io/parser"
+	"github.com/stn-ptr/socketio/engineio"
+	"github.com/stn-ptr/socketio/engineio/transport"
+	"github.com/stn-ptr/socketio/engineio/transport/polling"
+	"github.com/stn-ptr/socketio/logger"
+	"github.com/stn-ptr/socketio/parser"
 )
 
 var EmptyAddrErr = errors.New("empty addr")

@@ -5,7 +5,7 @@ import (
 	"io"
 	"io/ioutil"
 
-	"github.com/googollee/go-socket.io/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/frame"
 )
 
 type fakeConnReader struct {

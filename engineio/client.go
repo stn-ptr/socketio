@@ -8,11 +8,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/googollee/go-socket.io/engineio/frame"
-	"github.com/googollee/go-socket.io/engineio/packet"
-	"github.com/googollee/go-socket.io/engineio/session"
-	"github.com/googollee/go-socket.io/engineio/transport"
-	"github.com/googollee/go-socket.io/logger"
+	"github.com/stn-ptr/socketio/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/packet"
+	"github.com/stn-ptr/socketio/engineio/session"
+	"github.com/stn-ptr/socketio/engineio/transport"
+	"github.com/stn-ptr/socketio/logger"
 )
 
 // Opener is client connection which need receive open message first.

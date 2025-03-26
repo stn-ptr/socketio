@@ -8,8 +8,8 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/googollee/go-socket.io/engineio"
-	"github.com/googollee/go-socket.io/parser"
+	"github.com/stn-ptr/socketio/engineio"
+	"github.com/stn-ptr/socketio/parser"
 )
 
 // Conn is a connection in go-socket.io

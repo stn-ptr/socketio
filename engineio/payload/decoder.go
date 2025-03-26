@@ -6,8 +6,8 @@ import (
 	"io"
 	"io/ioutil"
 
-	"github.com/googollee/go-socket.io/engineio/frame"
-	"github.com/googollee/go-socket.io/engineio/packet"
+	"github.com/stn-ptr/socketio/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/packet"
 )
 
 type byteReader interface {

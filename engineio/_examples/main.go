@@ -6,7 +6,7 @@ import (
 	"log"
 	"net/http/httptest"
 
-	"github.com/googollee/go-socket.io/engineio"
+	"github.com/stn-ptr/socketio/engineio"
 )
 
 func main() {

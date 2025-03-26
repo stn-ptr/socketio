@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/googollee/go-socket.io/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/frame"
 )
 
 type Frame struct {

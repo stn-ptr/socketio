@@ -7,8 +7,8 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/googollee/go-socket.io/engineio/frame"
-	"github.com/googollee/go-socket.io/engineio/packet"
+	"github.com/stn-ptr/socketio/engineio/frame"
+	"github.com/stn-ptr/socketio/engineio/packet"
 )
 
 // FrameReader reads a frame. It needs be closed before next reading.

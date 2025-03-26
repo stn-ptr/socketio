@@ -3,8 +3,8 @@ package socketio
 import (
 	"log"
 
-	"github.com/googollee/go-socket.io/logger"
-	"github.com/googollee/go-socket.io/parser"
+	"github.com/stn-ptr/socketio/logger"
+	"github.com/stn-ptr/socketio/parser"
 )
 
 var emtpyFH = newAckFunc(func() {})
